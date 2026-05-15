@@ -1,0 +1,6 @@
+{
+  "name": "LoanWheels",
+  "description": "AI Powered Vehicle Loan and Service Management System with real-time tracking, AI eligibility prediction, and automated service reminders.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
